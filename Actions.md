@@ -1,8 +1,5 @@
 # Actions
 
-
-# Actions
-
 Actions are a pulse-based, level-global way of encoding highly custom logic in maps.
 
 Actions may be placed anywhere within the map, including filler rooms, and will be alerted from anywhere.
@@ -32,7 +29,40 @@ Groups: SecondLoop
 Path: event:/game/general/thing_booped
 ```
 
-Action cannot alert builtin action groups, and will error on level load if configured to.
+---
+
+## Builtin Action Groups
+
+Actions have a set of builtin groups that fire when certain events happen in the game.
+
+Builtin action groups cannot be alerted manually. If an entity is configured to do so, the level will fail to load.
+
+The following action groups exist: 
+
+- `#BerryCollect` - Alerted when a strawberry is collected.
+- `#CassetteBlock0` - Alerted when blue cassette blocks become tangible.
+- `#CassetteBlock1` - Alerted when red cassette blocks become tangible.
+- `#CassetteBlock2` - Alerted when yellow cassette blocks become tangible.
+- `#CassetteBlock3` - Alerted when green cassette blocks become tangible.
+- `#PlayerAirborne` - Alerted when the player leaves the ground.
+- `#PlayerLand` - Alerted when the player touches the ground.
+- `#PlayerDie` - Alerted when the player dies.
+- `#PlayerDash` - Alerted when the player dashes.
+- `#PlayerGrab` - Alerted when the player grabs.
+- `#PlayerClimbJump` - Alerted when the player performs a climb jump.
+- `#PlayerSuperWallJump` - Alerted when the player performs a wallbounce.
+- `#PlayerSuperJump` - Alerted when the player performs a super or hyper.
+- `#PlayerWallJump` - Alerted when the player does a walljump.
+- `#PlayerJump` - Alerted when the player jumps.
+- `#PlayerSideflip` - Alerted when the player performs a [sideflip](Sideflipping).
+- `#SeekerDie` - Alerted when a seeker dies.
+- `#InitActions` - Alerted when actions are initialized. This is only called once when the level loads. 
+- `#LoadLevel` - Alerted when a new room is loaded, be it by respawning, entering a new room, or from the map.
+- `#Tick` - Alerted every update tick.
+- `#DashSwitchHit` - Alerted when a dash switch is hit. Also see [Action Dash Switches](#action-dash-switch).
+- `#TouchSwitchActivated` - Alerted when a touch switch is activated.
+- `#TouchSwitchFinished` - Alerted when all touch switches in a room are activated.
+- `#TorchLit` - Alerted when a torch (as seen in the Mirror Temple) is activated.
 
 ---
 
