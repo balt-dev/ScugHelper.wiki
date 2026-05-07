@@ -6,7 +6,7 @@ Welcome to the ScugHelper wiki! This is a definitive listing of everything you c
 - [Actions](Actions)
 - [Entities](Entities)
 - [Misc](Misc)
-- [Special Session Variables](Special Session Variables)
+- [Special Session Variables](Special-Session-Variables)
 - [Text](Text)
 - [Triggers](Triggers)
 
