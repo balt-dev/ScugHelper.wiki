@@ -6,6 +6,9 @@
 ## Entities and Triggers
 
 ### Action Gate
+
+[Gate](Entities#gates) that alerts a set of action groups when crossed. 
+
 ### Action Dash Switch
 ### Action Temple Gate
 ### Action Listener Controller
