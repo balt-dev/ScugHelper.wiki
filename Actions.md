@@ -54,7 +54,7 @@ The following action groups exist:
 - `#PlayerSuperJump` - Alerted when the player performs a super or hyper.
 - `#PlayerWallJump` - Alerted when the player does a walljump.
 - `#PlayerJump` - Alerted when the player jumps.
-- `#PlayerSideflip` - Alerted when the player performs a [sideflip](Sideflipping).
+- `#PlayerSideflip` - Alerted when the player performs a [sideflip](Misc#sideflipping).
 - `#SeekerDie` - Alerted when a seeker dies.
 - `#InitActions` - Alerted when actions are initialized. This is only called once when the level loads. 
 - `#LoadLevel` - Alerted when a new room is loaded, be it by respawning, entering a new room, or from the map.
