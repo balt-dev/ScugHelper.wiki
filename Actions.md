@@ -98,7 +98,7 @@ When alerted, spawns a Key entity on top of the player. The Key entity will have
 
 ### Action - End Level
 
-When alerted, end the level. See: the [Level End Trigger](Entities#level-end-trigger).
+When alerted, end the level. See: the [Level End Trigger](Triggers#level-end-trigger).
 
 ### Action - Set Player Inventory
 
