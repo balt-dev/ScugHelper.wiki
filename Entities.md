@@ -102,6 +102,9 @@ Rectangular entity that is only solid for the Player while they are in any Boost
 ### Rebound Blocks
 ### Brass Berry
 ### Text
+
+See [the page for Text](Text).
+
 ### Square Gem
 ### Dashless Crystal Heart
 ### Recoil Bumper
