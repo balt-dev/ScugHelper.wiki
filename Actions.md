@@ -73,18 +73,69 @@ The following action groups exist:
 [Gate](Entities#gates) that alerts a set of action groups when crossed. 
 
 ### Action Dash Switch
+
+Dash switch that activates a set of action groups when triggered. Will not trigger temple gates that are set to "Nearest Dash Switch".
+
 ### Action Temple Gate
+
+Temple gate that opens on and closes on the alerting of two different sets of action groups. 
+
 ### Action Listener Controller
+
+Controller that performs a player collision at some position in the room it is placed in when an action group is alerted. 
+
 ### Action - Forward
+
+When alerted, alerts a set of action groups.
+
 ### Action - Kill Player
-### Action - Session Expression
-### Action - Session Expression Condition
-### Action - Session Expression Listener
+
+When alerted, kills the player.
+
 ### Action - Give Key
+
+When alerted, spawns a Key entity on top of the player. The Key entity will have a randomized ID.
+
 ### Action - End Level
+
+When alerted, end the level. See: the [Level End Trigger](Entities#level-end-trigger).
+
 ### Action - Set Player Inventory
+
+When alerted, sets the player's max dash count, backpack state, and whether or not they refill their dash on the ground.
+
 ### Action - Pause Game
+
+When alerted, forcibly pause the game.
+
 ### Action - Play Sound
+
+When alerted, play some sound. The event path to any given sound can be found in Everest's Sound Test.
+
 ### Action - Freezeframe
+
+When alerted, freeze the game for a given amount of frames.
+
 ### Action - Set Player State
+
+When alerted, set the player's state machine state to a given value.
+
 ### Action - Snowball
+
+When alerted, send a singular snowball at the player. This snowball will not respawn.
+
+---
+
+The following actions require [FrostHelper](https://github.com/JaThePlayer/FrostHelper/wiki) to be installed.
+
+### Action - Session Expression
+
+When alerted, set some Flag, Counter, or Slider to the value of a given Session Expression.
+
+### Action - Session Expression Condition
+
+When alerted, if the given Session Expression is true or truthy, alerts a set of action groups.
+
+### Action - Session Expression Listener
+
+When a given Session Expression becomes true, alerts a set of action groups.
