@@ -10,42 +10,40 @@
 ## Brass Berry
 ## Text
 ## Square Gem
-## Crystal Heart (Dashless)
+## Dashless Crystal Heart
 ## Recoil Bumper
 ## Acceleration Field
-## Grounded Refill
-## Grounded Refill (Two Dashes)
-## Hiccup Refill
-## Midair Refill
-## Freeze Refill
-## Speed Refill
+## Gates
+### Refill Gate
+### Teleport Gate
+### Speedcheck Gate
+### Holdable Gate
+## Refills
+### Grounded Refill
+### Grounded Refill
+### Hiccup Refill
+### Midair Refill
+### Freeze Refill
+### Speed Refill
+### Seeker Refill
+### De-Seeker Field
+### Overcharge Refill
+### Limbo Refill
+### Limbo Field
+### Refill Field 
 ## Tungsten Cube
 ## Fastfall Block
 ## Flag-Controlled Temple Eye
-## Refill Gate
-## Teleport Gate
-## Speedcheck Gate
-## Holdable Gate
 ## Outline
 ## Entity Field
 ## Extremely Fragile Block
 ## Controllable Falling Block
 ## Neutralless Ice Wall/Wall Booster
 ## Flag Gate
-## Seeker (Fragile)
+## Fragile Seeker
 ## Seeker Temple Gate
-## Overcharge Refill
 ## Starjump Railing
-## Limbo Refill
-## Limbo Field
-## Seeker Refill
-## De-Seeker Field
 ## Subpixel Kill Field
-## Refill Field 
-## Global Trigger Flag Listener
-## Global Trigger Action Listener
-## Global Entity Action Listener
-## Entity Globalizer
 ## Seeker Spinner
 ## Seeker Spikes
 ## Moving Seeker Barrier
