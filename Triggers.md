@@ -7,7 +7,7 @@
 
 
 ## Teleport
-Trigger that acts like the Teleport Gate. See: [the documentation for the Teleport Gate](wiki/Entities).
+Trigger that acts like the Teleport Gate. See: [the documentation for the Teleport Gate](wiki/Entities#Teleport Gate).
 
 ## Seeker Trigger
 
