@@ -5,8 +5,6 @@ Text entities display a specific string in the map.
 Any text in a text entity's input outside of {curly braces} is left raw,
 and curly braces specify a specifc formatter for the text inside them.
 
-Formatters have a format of `{name:value}`. Not specifying a name makes it default to the empty string.
-
 Below is a list of all formatters:
 
 - `{LOC_KEY}` or `{:LOC_KEY}` - The string specified by the key in the current localization file. Should ideally be used whenever possible.
