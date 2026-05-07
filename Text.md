@@ -7,7 +7,7 @@ and curly braces specify a specifc formatter for the text inside them.
 
 Below is a list of all formatters:
 
-- `{LOC_KEY}` or `{:LOC_KEY}` - The string specified by the key in the current localization file. Should ideally be used whenever possible.
+- `{LOC_KEY}` or `{:LOC_KEY}` - The string specified by the key in the current localization file. Should ideally be used whenever possible in place of raw text.
 - `{flag:FlagName}` - Either `true` or `false`, depending on whether the given flag is set.
 - `{counter:CounterName}` - The integer value of the given counter, or 0 if it doesn't exist.
 - `{slider:SliderName}` - The value of the given slider, formatted as a percentage.
