@@ -29,6 +29,10 @@ When a holdable is placed on top of this gate, it loses its collider, and is ins
 
 Performs a player collision check at some specific position when crossed.
 
+### Flag Gate
+
+Sets a flag's state when crossed.
+
 ---
 
 ## Refills
@@ -99,35 +103,111 @@ Invisible entity that moves an attached entity around itself at a given RPM and 
 Rectangular entity that is only solid for the Player while they are in any Booster.
 
 ### Gripwalls
+
+Entity that attaches to walls and blocks vertical movement on them, optionally recovering either dashes, stamina, or both.
+
 ### Rebound Blocks
+
+Block that rebounds the player when hit, optionally restoring some amount of dashes, and always restoring stamina.
+
 ### Brass Berry
+
+Strawberry that is collected when the chapter ends. Stays with the player between deaths and Save & Quit. Sets the `HasBrassBerry` flag when held.
+
 ### Text
 
 See [the page for Text](Text).
 
 ### Square Gem
+
+Entity that, when collided with on any of its four sides, bounces the player in a cardinal direction like a Crystal Heart.
+
 ### Dashless Crystal Heart
+
+Crystal Heart that is collected when touched by the player.
+
 ### Recoil Bumper
+
+Bumper that moves the other direction when it is hit. 
+
 ### Acceleration Field
+
+Rectangular field that accelerates any entities within it by a given acceleration vector.
+
 ### Tungsten Cube
+
+Extremely heavy holdable that reduces jump height when held.
+
 ### Fastfall Block
+
+Breakable block that is broken when fastfalled into.
+
 ### Flag-Controlled Temple Eye
+
+Temple eye that is only open when some flag is set.
+
 ### Outline
+
+Customizable display entity meant to mark a rectangular space. Based on the outline seen when crushed by a solid with Invincibility on.
+
 ### Entity Field
+
+Field that is tangible for some whitelist or blacklist of entity types.
+
 ### Extremely Fragile Block
+
+Block that breaks just before being collided with by anything.
+
 ### Controllable Falling Block
+
+Falling block that has gravity in the direction it was last climbed.
+
 ### Neutralless Ice Wall/Wall Booster
-### Flag Gate
+
+Ice wall, or wall booster, that blocks neutrals on the wall that it's placed on. Respects the current Core mode.
+
 ### Fragile Seeker
+
+Seeker that is killed when bounced on.
+
 ### Seeker Temple Gate
+
+Temple gate that opens when no seekers are present in the current room.
+
 ### Starjump Railing
+
+Railing for the starjump blocks as seen in Chapter 6 as a standalone entity. Attaches to any solids it's placed on.
+
 ### Subpixel Kill Field
-### Seeker Spinner
-### Seeker Spikes
+
 ### Moving Seeker Barrier
-### Moving Jellyfish Barrier
+
+Seeker barrier that moves sinusoidally back and forth a given line over time.
+
+### Seeker Spikes
+
+Spikes that are only solid for Seekers or the player while under the influence of the [Seeker Refill](#seeker-refill). Kills either when touched.
+
+### Seeker Spinner
+
+Spinner that is only solid for Seekers or the player while under the influence of the [Seeker Refill](#seeker-refill). Kills either when touched.
+
 ### Rotating Seeker Spinner
+
+Seeker spinner that moves around a point.
+
 ### Track Seeker Spinner 
-### Static Floaty Space Block
+
+Seeker spinner that moves along a track.
+
+### Static Moon Block
+
+Moon block that does not vertically oscillate over time.
+
 ### Angle Bumper
+
+Bumper that always sends the player at a specific angle.
+
 ### Hang Rail
+
+Holdable entity that moves along a track.
