@@ -1,3 +1,12 @@
 Welcome to the ScugHelper wiki! This is a definitive listing of everything you can do in ScugHelper.
 
-See the sidebar for pages.
+
+# Pages
+- [Home](Home)
+- [Actions](Actions)
+- [Entities](Entities)
+- [Misc](Misc)
+- [Special Session Variables](Special Session Variables)
+- [Text](Text)
+- [Triggers](Triggers)
+
