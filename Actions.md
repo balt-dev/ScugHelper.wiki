@@ -124,6 +124,21 @@ When alerted, set the player's state machine state to a given value.
 
 When alerted, send a singular snowball at the player. This snowball will not respawn.
 
+## Global Trigger Action Listener
+
+When placed atop a trigger, transforms that trigger into a global listener on the given set of action groups. The trigger will be considered as containing the player for one instant when any of the given action groups are alerted. Note that this may be unstable and/or crash for some triggers.
+
+## Global Entity Action Listener
+
+When placed atop an entity, transforms that entity into a global listener on the given set of action groups. The entity will be considered as touching the player for one instant when any of the given action groups are alerted. Note that this may be unstable and/or crash for some entities.
+
+## Global Trigger Flag Listener
+
+Not directly related to Actions, but can be placed anywhere in the level. When placed atop a trigger, transforms that trigger into a global listener on the set flag. The trigger will be considered as containing the player when the given flag is true. Note that this may be unstable and/or crash for some triggers.
+
+## Entity Globalizer
+Not directly related to Actions, but can be placed anywhere in the level. When placed atop an entity, transforms that entity into a global controller across the entire level. All rooms will be considered as containing the given entity, and it will not be removed or reloaded until the level ends or is fully reloaded. Note that this may be unstable and/or crash for some entities.
+
 ---
 
 The following actions require [FrostHelper](https://github.com/JaThePlayer/FrostHelper/wiki) to be installed.
