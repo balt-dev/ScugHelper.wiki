@@ -29,3 +29,9 @@ Trigger that acts like the Teleport Gate. See: [the documentation for the Telepo
 
 ## Seeker Trigger
 Trigger that activates the effect of the Seeker Refill. See: [the documentation for the Seeker Refill](Entities#seeker-refill).
+
+## Count Entities
+Counts the number of entities in the current room that are of a given list of SIDs, and sets a given counter to the total.
+
+## Death Effect
+Plays a custom death effect at a given position, with a custom color, texture, and count.
