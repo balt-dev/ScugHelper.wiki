@@ -124,6 +124,10 @@ When alerted, set the player's state machine state to a given value.
 
 When alerted, send a singular snowball at the player. This snowball will not respawn.
 
+### Action - Lightning Strike
+
+When alerted, play a lightning strike at a given position.
+
 ## Global Trigger Action Listener
 
 When placed atop a trigger, transforms that trigger into a global listener on the given set of action groups. The trigger will be considered as containing the player for one instant when any of the given action groups are alerted. Note that this may be unstable and/or crash for some triggers.
