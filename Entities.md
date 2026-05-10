@@ -211,3 +211,27 @@ Bumper that always sends the player at a specific angle.
 ### Hang Rail
 
 Holdable entity that moves along a track.
+
+### Tightrope
+
+Jumpthru that is only collidable by any entities that are standing on it. Can be ducked through.
+
+### Camera Blocker
+
+Blocks the camera from moving into a specific rectangle. Can be toggled with a flag.
+
+### Debug Wall
+
+Makes a fake foreground/background wall for debug/editor view only.
+
+### Editor Hide Controller
+
+Hides the room the controller is placed in from the editor.
+
+### Flag Clutter Switch
+
+Clutter switch that drives a flag when hit.
+
+### Flag Clutter Block
+
+Clutter block that is driven by a flag.
