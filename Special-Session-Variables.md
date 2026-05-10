@@ -17,6 +17,10 @@ ScugHelper sets some session variables every frame to expose certain level varia
 - `ScugHelper.HasOvercharge` - Settable
 - `ScugHelper.InLimbo` - Settable
 
+### Only available with [GravityHelper](https://github.com/swoolcock/GravityHelper)
+
+- `ScugHelper.GravityHelper.PlayerInverted` - Settable
+
 ## Counters
 
 - `ScugHelper.DeathCount`
