@@ -1,4 +1,4 @@
-# Entitites
+# Entities
 
 ---
 
