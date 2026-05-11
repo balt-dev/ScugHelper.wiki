@@ -180,6 +180,8 @@ Railing for the starjump blocks as seen in Chapter 6 as a standalone entity. Att
 
 ### Subpixel Kill Field
 
+Killbox that kills the player between a set range of subpixels.
+
 ### Moving Seeker Barrier
 
 Seeker barrier that moves sinusoidally back and forth a given line over time.
