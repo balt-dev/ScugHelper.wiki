@@ -22,7 +22,6 @@ Performs some comparison on the player's speed, and either kills them, sets thei
 
 ### Holdable Gate
 
-
 When a holdable is placed on top of this gate, it loses its collider, and is instead grabbed when the player touches this gate. Has faint particles to show where the gate is. Destroyed when the holdable is grabbed.
 
 ### Collide Gate
@@ -32,6 +31,10 @@ Performs a player collision check at some specific position when crossed.
 ### Flag Gate
 
 Sets a flag's state when crossed.
+
+### Jellyfish Fizzle Gate
+
+Fizzles any jellyfish that cross it.
 
 ---
 
