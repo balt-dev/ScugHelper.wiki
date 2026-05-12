@@ -1,12 +1,12 @@
 # Triggers
 ---
-## Debug View Trigger
+## Debug View
 
 Forces the debug view to always be enabled whenever the player enters this trigger.
 
 It is important that the player properly leaves this trigger, or the internal value tracking whether to force debug view on will fall out of sync.
 
-## Level End Trigger
+## Level End
 
 When the player enters this triger, ends the level.
 
@@ -35,3 +35,6 @@ Counts the number of entities in the current room that are of a given list of SI
 
 ## Death Effect
 Plays a custom death effect at a given position, with a custom color, texture, and count.
+
+## Camera Center
+Smoothly snaps the camera to the player's X or Y position.
