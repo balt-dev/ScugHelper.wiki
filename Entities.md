@@ -97,6 +97,12 @@ Boosters, similar to the red and green boosters from vanilla, that bounce when i
 
 These boosters can be given a custom gravity vector and speed.
 
+### Macabre Booster
+
+Red booster that kills you if you don't dash out of it before hitting something.
+
+This booster can also be given a custom gravity vector and speed.
+
 ### Cyclers
 
 Invisible entity that moves an attached entity around itself at a given RPM and radius, starting at some given angle.
