@@ -16,6 +16,9 @@ ScugHelper sets some session variables every frame to expose certain level varia
 - `ScugHelper.HasMidair` - Settable
 - `ScugHelper.HasOvercharge` - Settable
 - `ScugHelper.InLimbo` - Settable
+- `ScugHelper.SaveQuitDisabled` - Settable
+- `ScugHelper.FrostHelper.Enabled`
+- `ScugHelper.GravityHelper.Enabled`
 
 ### Only available with [GravityHelper](https://github.com/swoolcock/GravityHelper)
 
