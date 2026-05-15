@@ -246,3 +246,11 @@ Clutter switch that drives a flag when hit.
 ### Flag Clutter Block
 
 Clutter block that is driven by a flag.
+
+### Manual/Flag Cassette Block
+
+Cassette block that is driven by a flag or action. Retexturable and recolorable.
+
+### Cassette Flag Controller
+
+Controller that sets certain session flags based on intervals in the cassette block beat index. Does not need cassette blocks in the room to function.
