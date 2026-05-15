@@ -36,6 +36,7 @@ ScugHelper sets some session variables every frame to expose certain level varia
 - `ScugHelper.LevelWidth`
 - `ScugHelper.LevelHeight`
 - `ScugHelper.FPS`
+- `ScugHelper.CassetteBlockIndex`
 
 ## Sliders
 
