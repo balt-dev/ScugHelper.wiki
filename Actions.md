@@ -63,6 +63,14 @@ The following action groups exist:
 - `#TouchSwitchActivated` - Alerted when a touch switch is activated.
 - `#TouchSwitchFinished` - Alerted when all touch switches in a room are activated.
 - `#TorchLit` - Alerted when a torch (as seen in the Mirror Temple) is activated.
+- `#PlayerBounce` - Alerted when the player bounces.
+- `#PlayerSuperBounce` - Alerted when the player does a 'super bounce'. Springs do this, for example.
+- `#PlayerPointBounce` - Alerted when the player does a 'point bounce'. Pufferfish do this, for example.
+- `#PlayerPickup` - Alerted when the player picks up a holdable.
+- `#PlayerDrop` - Alerted when the player drops a holdable.
+- `#PlayerThrow` - Alerted when the player throws a holdable.
+- `#PlayerRebound` - Alerted when the player rebounds off of a surface.
+- `#PlayerReflectBounce` - Alerted when the player reflects off of a surface.
 
 ---
 
