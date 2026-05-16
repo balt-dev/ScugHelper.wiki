@@ -254,3 +254,15 @@ Cassette block that is driven by a flag or action. Retexturable and recolorable.
 ### Cassette Flag Controller
 
 Controller that sets certain session flags based on intervals in the cassette block beat index. Does not need cassette blocks in the room to function.
+
+### Custom Kevin Controller
+
+Controller that changes certain things about how Kevins (Crush Blocks) work.
+
+### Outline Spinner
+
+Spinner that only draws its outline. Retexturable.
+
+### Outline Spinner Color Controller
+
+Controller that changes the color of all outline spinners in the room.
