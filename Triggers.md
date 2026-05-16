@@ -38,3 +38,6 @@ Plays a custom death effect at a given position, with a custom color, texture, a
 
 ## Camera Center
 Smoothly snaps the camera to the player's X or Y position.
+
+## Dash Restriction Trigger
+Snaps the player's dash to the closest from a set of directions.
