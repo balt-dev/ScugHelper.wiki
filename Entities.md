@@ -79,7 +79,7 @@ Keeps all horizontal speed and multiplies it by 1.2x when doing a super, hyper, 
 
 Disables all collisions with the player from any entities that are not a `Platform`, `Trigger`, `InvisibleBarrier`, or [`RefillField`](#refill-field). Consumed when no input buttons have been pressed or held for at least 0.5 seconds.
 
-### Limbo Field
+### Limbo Barrier
 
 Solid that is only tangible while the player is under the effects of a Limbo Refill.
 
@@ -107,7 +107,7 @@ This booster can also be given a custom gravity vector and speed.
 
 Invisible entity that moves an attached entity around itself at a given RPM and radius, starting at some given angle.
 
-### Booster Field
+### Booster Barrier
 
 Rectangular entity that is only solid for the Player while they are in any Booster.
 
@@ -159,7 +159,7 @@ Temple eye that is only open when some flag is set.
 
 Customizable display entity meant to mark a rectangular space. Based on the outline seen when crushed by a solid with Invincibility on.
 
-### Entity Field
+### Entity Barrier
 
 Field that is tangible for some whitelist or blacklist of entity types.
 
@@ -266,3 +266,7 @@ Spinner that only draws its outline. Retexturable.
 ### Outline Spinner Color Controller
 
 Controller that changes the color of all outline spinners in the room.
+
+### Flag Barrier
+
+Field that is tangible while a certain flag is in a given state.
