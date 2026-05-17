@@ -18,6 +18,7 @@ ScugHelper sets some session variables every frame to expose certain level varia
 - `ScugHelper.InLimbo` - Settable
 - `ScugHelper.SaveQuitDisabled` - Settable
 - `ScugHelper.PlayerHolding`
+- `ScugHelper.PlayerDucking`
 - `ScugHelper.FrostHelper.Enabled`
 - `ScugHelper.GravityHelper.Enabled`
 
