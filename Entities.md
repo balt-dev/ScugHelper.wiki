@@ -73,7 +73,7 @@ Kills all seekers inside it, and transforms the player back to their normal form
 
 Keeps all speed after a dash, no matter which direction the dash was.
 Multiplies horizontal speed by 1.1x when a dash is performed.
-Keeps all horizontal speed and multiplies it by 1.2x when doing a super, hyper, or wavedash, and consumes the refill.
+Keeps all speed and multiplies it by 1.2x when doing a super, hyper, or wavedash, and consumes the refill.
 Keeps all vertical speed and multiplies it by 1.2x when doing a wallbounce.
 Removes the dash cooldown and keeps upwards vertical speed greater than the normal 105 px/s when going through an upwards screen transition.
 
