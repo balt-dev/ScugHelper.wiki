@@ -270,3 +270,7 @@ Controller that changes the color of all outline spinners in the room.
 ### Flag Barrier
 
 Field that is tangible while a certain flag is in a given state.
+
+### Mid-Step Portals
+
+Horizontal portals that teleport any actor that touches them to the other side, in the middle of their `MoveH`, so that they will not collide with solids behind the portal. May hurt performance with many actors or many portals on screen, please be careful.
