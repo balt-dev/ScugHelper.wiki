@@ -41,3 +41,9 @@ Smoothly snaps the camera to the player's X or Y position.
 
 ## Dash Restriction Trigger
 Snaps the player's dash to the closest from a set of directions. Inspired by Starfish by casju0.
+
+## Limbo Glitch State
+Enters the limbo glitch state, normally attained by teleporting the player with a room reload shortly after death. Go play [Limbo by Somera](https://gamebanana.com/mods/632731) if you don't know what this is.
+
+## Exits Limbo Glitch State
+Exits the limbo glitch state. Go play [Limbo by Somera](https://gamebanana.com/mods/632731) if you don't know what this is.
