@@ -9,7 +9,7 @@ ScugHelper provides its own instance of Lua, and with it, its own restrictions:
 - `require` uses an Everest content filepath, albeit with the `/` replaced with `.` (for example, `require "Assets.ProceduralTilemap.YourMod.library"`)
 - `print` will log in the Celeste debug console, opening it if it's not already open
 
-ScugHelper also supplies its own small Lua api, accessible via:
+ScugHelper also supplies its own small Lua API, accessible via:
 ```lua
 local scughelper = require "scughelper"
 ```
