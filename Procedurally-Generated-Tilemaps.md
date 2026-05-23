@@ -22,7 +22,7 @@ The API is detailed below.
 
 Calculates [Perlin noise](https://en.wikipedia.org/wiki/Perlin_noise) at a given position.
 
-> `scughelper.flags` / `scughelper.counters` / `scughelper.sliders`
+> `scughelper.flags: table[boolean]` / `scughelper.counters: table[integer]` / `scughelper.sliders: table[number]`
 
 Read-only tables that allow you to access the current session flags, counters, and sliders, including [Special Session Variables](Special-Session-Variables). You cannot set their values.
 
