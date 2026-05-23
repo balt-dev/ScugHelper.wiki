@@ -38,16 +38,14 @@ return {
     before = function()
         seed = math.random(-16777216, 16777216)
     end,
-    -- runs for each foreground tile in the tilemap, returns a character tilemap index
+    -- runs for each foreground tile in the tilemap, returns a character tileset index or nil
     foreground = function(x, y, width, height)
         local perlinVal = scughelper.perlin(y / 32, x / 32, 16, 0.5, seed)
         local distance = (perlinVal - (((y + 48) / 105))) * 105
-        -- return tileset index
         if distance <= -1 + math.random() - 0.5 then return '1' end
         if distance <= 0 then return '3' end
-        -- nil leaves it empty
     end,
-    -- runs for each background tile in the tilemap, returns a character tilemap index
+    -- runs for each background tile in the tilemap, returns a character tileset index or nil
     background = function(x, y, width, height)
         local perlinVal = scughelper.perlin(y / 32, x / 32, 16, 0.5, seed)
         local distance = (perlinVal - (((y + 48) / 105))) * 105
