@@ -48,6 +48,6 @@ Enters the limbo glitch state, normally attained by teleporting the player with 
 ## Exits Limbo Glitch State
 Exits the limbo glitch state. Go play [Limbo by Somera](https://gamebanana.com/mods/632731) if you don't know what this is.
 
-### Regenerate Procedural Tilemaps
+## Regenerate Procedural Tilemaps
 Regenerates all procedural tilemaps in the room.
 See the page for [Procedurally Generated Tilemaps](Procedurally-Generated-Tilemaps).
