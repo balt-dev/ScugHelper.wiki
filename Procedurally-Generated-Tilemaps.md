@@ -1,3 +1,5 @@
+# Procedurally Generated Tilemaps
+
 The Procedurally Generated Tilemap entity uses a Lua file with a custom, sandboxed API to generate a tilemap at runtime.
 
 ScugHelper provides its own instance of Lua, and with it, its own restrictions:
