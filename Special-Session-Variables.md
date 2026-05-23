@@ -40,6 +40,7 @@ ScugHelper sets some session variables every frame to expose certain level varia
 - `ScugHelper.LevelHeight`
 - `ScugHelper.FPS`
 - `ScugHelper.CassetteBlockIndex`
+- `ScugHelper.EpochTime` (The amount of time since January 1st, 2020, in seconds)
 
 ## Sliders
 
