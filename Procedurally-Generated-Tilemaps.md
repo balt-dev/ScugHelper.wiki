@@ -14,6 +14,8 @@ ScugHelper also supplies its own small Lua API, accessible via:
 local scughelper = require "scughelper"
 ```
 
+Lua files are reloaded on level exit, and when reloading the room with F5.
+
 The API is detailed below.
 
 ## API
