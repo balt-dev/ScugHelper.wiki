@@ -3,7 +3,7 @@
 The Procedurally Generated Tilemap entity uses a Lua file with a custom, sandboxed API to generate a tilemap at runtime.
 
 ScugHelper provides its own instance of Lua, and with it, its own restrictions:
-- no `os`, `io`, `debug`, `package`, `loadfile`, `load`, `loadstring`, `dofile`, `coroutine`, `module`, `collectgarbage`, `newproxy`, `getfenv`, `setfenv, `rawget`, `rawset`
+- no `os`, `io`, `debug`, `package`, `loadfile`, `load`, `loadstring`, `dofile`, `coroutine`, `module`, `collectgarbage`, `newproxy`, `getfenv`, `setfenv`, `rawget`, `rawset`
 - **no access to C# types**
 - global variables are banned, must use `local`s only
 - `require` uses an Everest content filepath, albeit with the `/` replaced with `.` (for example, `require "Assets.ProceduralTilemap.YourMod.library"`)
