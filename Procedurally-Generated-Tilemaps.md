@@ -35,7 +35,7 @@ local seed = 0
 
 return {
     -- runs before all foreground and background calls
-    before = function()
+    before = function(xOffset, yOffset, width, height)
         seed = math.random(-16777216, 16777216)
     end,
     -- runs for each foreground tile in the tilemap, returns a character tileset index or nil
