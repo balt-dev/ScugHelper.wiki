@@ -11,6 +11,10 @@ ScugHelper provides its own instance of Lua, and with it, its own restrictions:
 
 Lua files are reloaded on level exit, and when reloading the room with F5.
 
+If two procedurally generating tilemaps use the same script, they will also share the same top level locals.
+
+ All functions will have access to the tilemap's entity ID in the next update of ScugHelper.
+
 ScugHelper also supplies its own small Lua API, accessible via:
 ```lua
 local scughelper = require "scughelper"
