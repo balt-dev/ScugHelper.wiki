@@ -51,3 +51,6 @@ Exits the limbo glitch state. Go play [Limbo by Somera](https://gamebanana.com/m
 ## Regenerate Procedural Tilemaps
 Regenerates all procedural tilemaps in the room.
 See the page for [Procedurally Generated Tilemaps](Procedurally-Generated-Tilemaps).
+
+## Unstuck
+Tries to remove the player from any solid they may be stuck in, or kills them if it can't.
