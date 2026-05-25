@@ -1,6 +1,4 @@
-# Procedurally Generated Tilemaps
-
-The Procedurally Generated Tilemap entity uses a Lua file with a custom, sandboxed API to generate a tilemap at runtime.
+# Lua API
 
 ScugHelper provides its own instance of Lua, and with it, its own restrictions:
 - no `os`, `io`, `debug`, `package`, `loadfile`, `load`, `loadstring`, `dofile`, `coroutine`, `module`, `collectgarbage`, `newproxy`, `getfenv`, `setfenv`, `rawget`, `rawset`
@@ -11,9 +9,7 @@ ScugHelper provides its own instance of Lua, and with it, its own restrictions:
 
 Lua files are reloaded on level exit, and when reloading the room with F5.
 
-If two procedurally generating tilemaps use the same script, they will also share the same top level locals.
-
- All functions will have access to the tilemap's entity ID in the next update of ScugHelper.
+Each entity reruns the imported Lua chunk, meaning top level locals are not shared between entities.
 
 ScugHelper also supplies its own small Lua API, accessible via:
 ```lua
@@ -30,9 +26,11 @@ Calculates [Perlin noise](https://en.wikipedia.org/wiki/Perlin_noise) at a given
 
 > `scughelper.flags: table[boolean]` / `scughelper.counters: table[integer]` / `scughelper.sliders: table[number]`
 
-Read-only tables that allow you to access the current session flags, counters, and sliders, including [Special Session Variables](Special-Session-Variables). You cannot set their values.
+Read-only tables that allow you to access the current session flags, counters, and sliders, including [Special Session Variables](Special-Session-Variables). These can also be assigned to.
 
-## Example
+## Procedurally Generated Tilemaps
+
+The Procedurally Generated Tilemap entity uses a Lua file that returns a table of functions to run to generate the tilemap. For example:
 
 ```lua
 local scughelper = require "scughelper"
