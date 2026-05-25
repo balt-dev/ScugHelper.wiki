@@ -28,6 +28,10 @@ Calculates [Perlin noise](https://en.wikipedia.org/wiki/Perlin_noise) at a given
 
 Tables that allow you to access the current session flags, counters, and sliders, including [Special Session Variables](Special-Session-Variables). These can also be assigned to.
 
+> `scughelper.alertActions(targets: string[]): void`
+
+Alerts the given set of action groups.
+
 ## Procedurally Generated Tilemaps
 
 The Procedurally Generated Tilemap entity uses a Lua file that returns a table of functions to run to generate the tilemap. For example:
