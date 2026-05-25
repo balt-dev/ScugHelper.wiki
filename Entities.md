@@ -167,6 +167,10 @@ Breakable block that is broken when fastfalled into.
 
 Temple eye that is only open when some flag is set.
 
+### Proximity Temple Eye
+
+Temple eye that is only open when the tracked entity is within a certain radius.
+
 ### Outline
 
 Customizable display entity meant to mark a rectangular space. Based on the outline seen when crushed by a solid with Invincibility on.
@@ -289,3 +293,7 @@ Horizontal portals that teleport any actor that touches them to the other side, 
 
 ### Procedurally Generated Tilemaps
 See the page for [Procedurally Generated Tilemaps](Procedurally-Generated-Tilemaps).
+
+### Elsewhere Watchtower
+
+Watchtower that first moves the camera to a given position when used.
