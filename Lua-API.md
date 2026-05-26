@@ -13,7 +13,9 @@ Each entity reruns the imported Lua chunk, meaning top level locals are not shar
 
 ScugHelper also supplies its own small Lua API, accessible via the `scughelper` global table.
 
-The API is detailed below.
+## Warning
+
+If a Lua script enters an infinite loop, **the game will hard crash without an error log.** Please be careful to make sure your Lua scripts don't enter this state.
 
 ## API
 
