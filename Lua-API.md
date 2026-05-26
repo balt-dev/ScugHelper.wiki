@@ -11,10 +11,7 @@ Lua files are reloaded on level exit, and when reloading the room with F5.
 
 Each entity reruns the imported Lua chunk, meaning top level locals are not shared between entities.
 
-ScugHelper also supplies its own small Lua API, accessible via:
-```lua
-local scughelper = require "scughelper"
-```
+ScugHelper also supplies its own small Lua API, accessible via the `scughelper` global table.
 
 The API is detailed below.
 
