@@ -75,6 +75,8 @@ Keeps all speed after a dash, no matter which direction the dash was.
 
 Keeps all horizontal speed and multiplies it by 1.2x when doing a super, hyper, or wavedash, and consumes the refill.
 
+Keeps all horizontal speed when performing a reverse super, hyper, or wavedash. 
+
 Removes the dash cooldown and keeps upwards vertical speed greater than the normal 105 px/s when going through an upwards screen transition.
 
 When the `ScugHelper.EnableSillyOverchargeBehavior` flag is set:
