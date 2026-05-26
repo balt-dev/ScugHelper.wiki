@@ -17,7 +17,7 @@ ScugHelper also supplies its own small Lua API, accessible via the `scughelper` 
 
 ## Warning
 
-If a Lua script enters an infinite loop, the game will freeze for a few seconds, and then the script will error with a message.
+If a Lua script enters an infinite loop, the game will freeze for a few seconds, and then the script will error.
 
 ## API
 
