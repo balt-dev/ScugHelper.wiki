@@ -36,6 +36,10 @@ Sets a flag's state when crossed.
 
 Fizzles any jellyfish that cross it.
 
+### Sandboxed Lua Gate
+
+See the page for the [Lua API](Lua API).
+
 ---
 
 ## Refills
