@@ -54,3 +54,6 @@ See the page for [Procedurally Generated Tilemaps](Procedurally-Generated-Tilema
 
 ## Unstuck
 Tries to remove the player from any solid they may be stuck in, or kills them if it can't.
+
+## Sandboxed Lua Trigger
+See the page for the [Lua API](Lua API).
