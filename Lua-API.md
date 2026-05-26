@@ -1,7 +1,7 @@
 # Lua API
 
 ScugHelper provides its own instance of Lua, and with it, its own restrictions:
-- no `os`, `io`, `debug`, `package`, `loadfile`, `load`, `loadstring`, `dofile`, `coroutine`, `module`, `collectgarbage`, `newproxy`, `getfenv`, `setfenv`, `rawget`, `rawset`
+- no `os`, `io`, `debug`, `package`, `loadfile`, `load`, `loadstring`, `dofile`, `coroutine`, `module`, `collectgarbage`, `newproxy`, `getfenv`, `setfenv`, `rawget`, `rawset`, `pcall`, `xpcall`
 - **no access to C# types**
 - global variables are banned, must use `local`s only
 - `require` uses an Everest content filepath, albeit with the `/` replaced with `.` (for example, `require "Assets.ProceduralTilemap.YourMod.library"`)
@@ -17,7 +17,7 @@ ScugHelper also supplies its own small Lua API, accessible via the `scughelper` 
 
 ## Warning
 
-If a Lua script enters an infinite loop, **the game will hard crash without an error log.** Please be careful to make sure your Lua scripts don't enter this state.
+If a Lua script enters an infinite loop, the game will freeze for a few seconds, and then the script will error with a message.
 
 ## API
 
