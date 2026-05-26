@@ -29,6 +29,12 @@ Groups: SecondLoop
 Path: event:/game/general/thing_booped
 ```
 
+Actions are complex and may be difficult to master.
+
+A lot of the power of Actions comes from either FrostHelper session expression actions, or the Lua action, depending on the wills of the map creator using them.
+
+The Lua action is generally cleaner and more powerful, but may be difficult to use if you don't know Lua. FrostHelper session expression actions are included for a simpler interface. Both are equivalent in their capabilities when used well.
+
 ---
 
 ## Builtin Action Groups
@@ -150,6 +156,10 @@ Not directly related to Actions, but can be placed anywhere in the level. When p
 
 ## Entity Globalizer
 Not directly related to Actions, but can be placed anywhere in the level. When placed atop an entity, transforms that entity into a global controller across the entire level. All rooms will be considered as containing the given entity, and it will not be removed or reloaded until the level ends or is fully reloaded. Note that this may be unstable and/or crash for some entities.
+
+### Action - Lua
+
+When alerted, runs some sandboxed Lua code. This code can access the [ScugHelper Lua API](Lua-API).
 
 ---
 
