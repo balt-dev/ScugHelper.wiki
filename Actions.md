@@ -142,6 +142,10 @@ When alerted, send a singular snowball at the player. This snowball will not res
 
 When alerted, play a lightning strike at a given position.
 
+### Action - Lua
+
+When alerted, runs some sandboxed Lua code. This code can access the [ScugHelper Lua API](Lua-API).
+
 ## Global Trigger Action Listener
 
 When placed atop a trigger, transforms that trigger into a global listener on the given set of action groups. The trigger will be considered as containing the player for one instant when any of the given action groups are alerted. Note that this may be unstable and/or crash for some triggers.
@@ -156,10 +160,6 @@ Not directly related to Actions, but can be placed anywhere in the level. When p
 
 ## Entity Globalizer
 Not directly related to Actions, but can be placed anywhere in the level. When placed atop an entity, transforms that entity into a global controller across the entire level. All rooms will be considered as containing the given entity, and it will not be removed or reloaded until the level ends or is fully reloaded. Note that this may be unstable and/or crash for some entities.
-
-### Action - Lua
-
-When alerted, runs some sandboxed Lua code. This code can access the [ScugHelper Lua API](Lua-API).
 
 ---
 
