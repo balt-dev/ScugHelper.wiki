@@ -11,6 +11,8 @@ Lua files are reloaded on level exit, and when reloading the room with F5.
 
 Each entity reruns the imported Lua chunk, meaning top level locals are not shared between entities.
 
+Any `Arguments` passed to lua files will be given through the `...` object.
+
 ScugHelper also supplies its own small Lua API, accessible via the `scughelper` global table.
 
 ## Warning
@@ -33,34 +35,40 @@ Alerts the given set of action groups.
 
 ## Procedurally Generated Tilemaps
 
-The Procedurally Generated Tilemap entity uses a Lua file that returns a table of functions to run to generate the tilemap. For example:
-
 ```lua
-local scughelper = require "scughelper"
-
-local seed = 0
-
 return {
     -- runs before all foreground and background calls
-    before = function(xOffset, yOffset, width, height)
-        seed = math.random(-16777216, 16777216)
-    end,
+    before = function(xOffset, yOffset, width, height) --[[ ... ]] end,
     -- runs for each foreground tile in the tilemap, returns a character tileset index or nil
-    foreground = function(x, y, width, height)
-        local perlinVal = scughelper.perlin(y / 32, x / 32, 5, 0.5, seed)
-        local distance = (perlinVal - (((y + 48) / 105))) * 105
-        if distance <= -1 + math.random() - 0.5 then return '1' end
-        if distance <= 0 then return '3' end
-    end,
+    foreground = function(x, y, width, height) --[[ ... ]] end,
     -- runs for each background tile in the tilemap, returns a character tileset index or nil
-    background = function(x, y, width, height)
-        local perlinVal = scughelper.perlin(y / 32, x / 32, 5, 0.5, seed)
-        local distance = (perlinVal - (((y + 48) / 105))) * 105
-        if distance <= 10 + (math.random() - 0.5) * 3 then return '3' end
-    end
+    background = function(x, y, width, height) --[[ ... ]] end
 }
 ```
 
-This will generate some basic dirt and snow hills and caves using perlin noise.
+If a function's behavior isn't wanted, it can be left out of the returned table. Any omitted functions will default to doing nothing.
+
+## Sandboxed Lua Trigger
+
+```lua
+return {
+    -- runs when the player enters the trigger
+    onEnter = function(x, y, width, height) --[[ ... ]] end,
+    -- runs each frame the player is in the trigger
+    onStay = function(x, y, width, height) --[[ ... ]] end,
+    -- runs when the player leaves the trigger
+    onLeave = function(x, y, width, height) --[[ ... ]] end
+}
+```
 
 If a function's behavior isn't wanted, it can be left out of the returned table. Any omitted functions will default to doing nothing.
+
+## Action - Sandboxed Lua / Sandboxed Lua Gate
+
+```lua
+return function()
+     -- takes no arguments, returns nothing
+end
+```
+
+These entities also feature an `InlineLua` field that, when not left empty, will place the given lua inside a function and run it directly instead of loading the function from a file.
