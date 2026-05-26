@@ -152,9 +152,9 @@ When alerted, play a lightning strike at a given position.
 
 When a given flag turns to a specified state, alerts a set of action groups.
 
-### Action - Lua
+### Action - Sandboxed Lua
 
-When alerted, runs some sandboxed Lua code. This code can access the [ScugHelper Lua API](Lua-API).
+See the page for the [Lua API](Lua API).
 
 ### Global Trigger Action Listener
 
