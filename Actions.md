@@ -29,11 +29,17 @@ Groups: SecondLoop
 Path: event:/game/general/thing_booped
 ```
 
+---
+
+## Notice
+
 Actions are complex and may be difficult to master.
 
 A lot of the power of Actions comes from either FrostHelper session expression actions, or the Lua action, depending on the wills of the map creator using them.
 
 The Lua action is generally cleaner and more powerful, but may be difficult to use if you don't know Lua. FrostHelper session expression actions are included for a simpler interface. Both are equivalent in their capabilities when used well.
+
+Use Actions responsibly.
 
 ---
 
