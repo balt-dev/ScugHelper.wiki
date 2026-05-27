@@ -61,7 +61,7 @@ ScugHelper has interoperability with Extended Variant Mode, exposing its compati
 All of these are settable.
 The full list of added special variables is below:
 
-### Flags
+<details> <summary><h3>Flags</h3></summary>
 
 - `ScugHelper.ExtendedVariantMode.DashAssist`
 - `ScugHelper.ExtendedVariantMode.Hiccups`
@@ -144,7 +144,9 @@ The full list of added special variables is below:
 - `ScugHelper.ExtendedVariantMode.WalllessWallbounce`
 - `ScugHelper.ExtendedVariantMode.WindCrouchMove`
 
-### Counters
+</details>
+
+<details> <summary><h3>Counters</h3></summary>
 
 - `ScugHelper.ExtendedVariantMode.JumpCount`
 - `ScugHelper.ExtendedVariantMode.AddSeekers`
@@ -163,7 +165,9 @@ The full list of added special variables is below:
 - `ScugHelper.ExtendedVariantMode.WallBounceDistance`
 - `ScugHelper.ExtendedVariantMode.WallJumpDistance`
 
-### Sliders
+</details>
+
+<details> <summary><h3>Sliders</h3></summary>
 
 - `ScugHelper.ExtendedVariantMode.VanillaGameSpeed`
 - `ScugHelper.ExtendedVariantMode.AirFriction`
@@ -223,3 +227,5 @@ The full list of added special variables is below:
 - `ScugHelper.ExtendedVariantMode.WaterSurfaceSpeedX`
 - `ScugHelper.ExtendedVariantMode.WaterSurfaceSpeedY`
 - `ScugHelper.ExtendedVariantMode.ZoomLevel`
+
+</details>
