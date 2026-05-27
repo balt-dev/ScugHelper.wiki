@@ -22,6 +22,7 @@ ScugHelper sets some session variables every frame to expose certain level varia
 - `ScugHelper.InBooster`
 - `ScugHelper.FrostHelper.Enabled`
 - `ScugHelper.GravityHelper.Enabled`
+- `ScugHelper.ExtendedVariantMode.Enabled`
 
 ### Only available with [GravityHelper](https://github.com/swoolcock/GravityHelper)
 
