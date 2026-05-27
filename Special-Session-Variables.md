@@ -53,3 +53,4 @@ ScugHelper sets some session variables every frame to expose certain level varia
 - `ScugHelper.PlayerSubpixelX` - Settable
 - `ScugHelper.PlayerSubpixelY` - Settable
 - `ScugHelper.PlayerStamina` - Settable
+- `ScugHelper.SessionTime`
