@@ -20,6 +20,11 @@ ScugHelper sets some session variables every so often to expose certain level va
 - `ScugHelper.PlayerHolding`
 - `ScugHelper.PlayerDucking`
 - `ScugHelper.InBooster`
+- `ScugHelper.DashHeld`
+- `ScugHelper.JumpHeld`
+- `ScugHelper.GrabHeld`
+- `ScugHelper.CrouchDashHeld`
+- `ScugHelper.TalkHeld`
 - `ScugHelper.FrostHelper.Enabled`
 - `ScugHelper.GravityHelper.Enabled`
 - `ScugHelper.ExtendedVariantMode.Enabled`
@@ -55,8 +60,9 @@ ScugHelper sets some session variables every so often to expose certain level va
 - `ScugHelper.PlayerSubpixelY` - Settable
 - `ScugHelper.PlayerStamina` - Settable
 - `ScugHelper.SessionTime`
+- `ScugHelper.AimX`
+- `ScugHelper.AimY`
 - `ScugHelper.SpecialSessionVariableUpdatePeriod` (The amount of time between when SSVs update, as set in the config)
-
 
 ## Extended Variant Mode
 ScugHelper has interoperability with Extended Variant Mode, exposing its compatible variants as flags, counters, or sliders.
