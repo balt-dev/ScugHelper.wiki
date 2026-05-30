@@ -1,6 +1,6 @@
 # Special Session Variables
 
-ScugHelper sets some session variables every frame to expose certain level variables to custom logic.
+ScugHelper sets some session variables every so often to expose certain level variables to custom logic.
 
 ## Flags
 
@@ -55,6 +55,7 @@ ScugHelper sets some session variables every frame to expose certain level varia
 - `ScugHelper.PlayerSubpixelY` - Settable
 - `ScugHelper.PlayerStamina` - Settable
 - `ScugHelper.SessionTime`
+- `ScugHelper.SpecialSessionVariableUpdatePeriod` (The amount of time between when SSVs update, as set in the config)
 
 
 ## Extended Variant Mode
