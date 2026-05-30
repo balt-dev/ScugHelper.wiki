@@ -306,4 +306,4 @@ Watchtower that first moves the camera to a given position when used.
 
 ### Eager Special Session Variable Controller
 
-Flushes the values of all Special Session Variables to the level's Session periodically.
+Flushes the values of all [Special Session Variables](Special-Session-Variables) to the level's Session periodically.
