@@ -1,7 +1,10 @@
 # Special Session Variables
 
-ScugHelper sets some session variables every so often to expose certain level variables to custom logic.
-These variables will always be up to date when obtained through the [ScugHelper Lua API](Lua-API), but may be slightly out of date when getting them from something that doesn't use `GetFlag`/`SetFlag`/`GetCounter`/`SetCounter`/`GetSlider`/`SetSlider`.
+ScugHelper hooks the getters/setters of session variables to expose certain level variables to custom logic.
+
+These variables can be obtained if calling through C#'s `GetFlag`/`SetFlag`/`GetCounter`/`SetCounter`/`GetSlider`/`SetSlider`, or something that uses them (e.g the [ScugHelper Lua API](Lua-API)), but are not actually stored in the level session.
+
+If you need these variables stored in the level session (for example, for compatibility with FrostHelper Session Expressions), use an [Eager Special Session Variable Controller](Entities#Eager-Special-Session-Variable-Controller).
 
 ## Flags
 
