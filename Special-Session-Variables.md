@@ -66,7 +66,6 @@ If you need these variables stored in the level session (for example, for compat
 - `ScugHelper.SessionTime`
 - `ScugHelper.AimX`
 - `ScugHelper.AimY`
-- `ScugHelper.SpecialSessionVariableUpdatePeriod` (The amount of time between when SSVs update, as set in the config)
 
 ## Extended Variant Mode
 ScugHelper has interoperability with Extended Variant Mode, exposing its compatible variants as flags, counters, or sliders.
