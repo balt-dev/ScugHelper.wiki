@@ -1,6 +1,7 @@
 # Special Session Variables
 
 ScugHelper sets some session variables every so often to expose certain level variables to custom logic.
+These variables will always be up to date when obtained through the [ScugHelper Lua API](Lua-API), but may be slightly out of date when getting them from something that doesn't use `GetFlag`/`SetFlag`/`GetCounter`/`SetCounter`/`GetSlider`/`SetSlider`.
 
 ## Flags
 
