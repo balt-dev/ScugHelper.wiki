@@ -21,6 +21,8 @@ If you need these variables stored in the level session (for example, for compat
 - `ScugHelper.HasOvercharge` - Settable
 - `ScugHelper.InLimbo` - Settable
 - `ScugHelper.SaveQuitDisabled` - Settable
+- `ScugHelper.RetryDisabled` - Settable
+- `ScugHelper.PauseDisabled` - Settable
 - `ScugHelper.PlayerHolding`
 - `ScugHelper.PlayerDucking`
 - `ScugHelper.InBooster`
