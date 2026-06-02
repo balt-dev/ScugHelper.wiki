@@ -34,10 +34,17 @@ If you need these variables stored in the level session (for example, for compat
 - `ScugHelper.FrostHelper.Enabled`
 - `ScugHelper.GravityHelper.Enabled`
 - `ScugHelper.ExtendedVariantMode.Enabled`
+- `ScugHelper.CommunalHelper.Enabled`
 
 ### Only available with [GravityHelper](https://github.com/swoolcock/GravityHelper)
 
 - `ScugHelper.GravityHelper.PlayerInverted` - Settable
+
+### Only available with [CommunalHelper](https://github.com/CommunalHelper/CommunalHelper)
+
+- `ScugHelper.CommunalHelper.CanDeployElytra` - Settable
+- `ScugHelper.CommunalHelper.IsElytraInfinite` - Settable
+- `ScugHelper.CommunalHelper.HasSeekerDash` - Settable
 
 ## Counters
 
@@ -55,6 +62,12 @@ If you need these variables stored in the level session (for example, for compat
 - `ScugHelper.CoreMode` - Settable (0 = None, 1 = Fire, 2 = Ice)
 - `ScugHelper.EpochTime` (The amount of time since January 1st, 2020, in seconds)
 
+### Only available with [CommunalHelper](https://github.com/CommunalHelper/CommunalHelper)
+
+- `ScugHelper.CommunalHelper.StElytra`
+- `ScugHelper.CommunalHelper.StDreamTunnelDash`
+- `ScugHelper.CommunalHelper.DreamTunnelDashCount` - Settable
+
 ## Sliders
 
 - `ScugHelper.TimeRate`
@@ -68,6 +81,10 @@ If you need these variables stored in the level session (for example, for compat
 - `ScugHelper.SessionTime`
 - `ScugHelper.AimX`
 - `ScugHelper.AimY`
+
+### Only available with [CommunalHelper](https://github.com/CommunalHelper/CommunalHelper)
+
+- `ScugHelper.CommunalHelper.ElytraCooldown` - Settable
 
 ## Extended Variant Mode
 ScugHelper has interoperability with Extended Variant Mode, exposing its compatible variants as flags, counters, or sliders.
