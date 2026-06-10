@@ -139,7 +139,7 @@ Block that rebounds the player when hit, optionally restoring some amount of das
 
 ### Brass Berry
 
-Strawberry that is collected when the chapter ends. Stays with the player between deaths and Save & Quit. Sets the `HasBrassBerry` flag when held.
+Strawberry that is collected when the chapter ends. Stays with the player between deaths and Save & Quit. Sets the `ScugHelper.HasBrassBerry` flag when held.
 
 ### Text
 
