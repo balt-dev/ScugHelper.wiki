@@ -105,6 +105,10 @@ Solid that is only tangible while the player is under the effects of a Limbo Ref
 
 Rectangular field that sets the state of the Midair, Overcharge, or Limbo refills.
 
+### Boost Refill
+
+Multiplies all player speed by a set value (by default, 1.75x).
+
 ---
 
 ## Other
@@ -311,3 +315,23 @@ Flushes the values of all [Special Session Variables](Special-Session-Variables)
 ### Flag Switch
 
 Core switch that toggles a flag.
+
+### Refill Crystal
+
+Holdable theo-like crystal that triggers a refill when dashed while holding.
+
+### Holdable Trajectory Controller
+
+Controller that changes the trajectory of all holdables in the current room.
+
+### Arbitrary Angle Spring
+
+Spring that can be set to any angle.
+
+### GPU Spinner
+
+Spinner that uses the GPU to render its outline. Probably more performant than regular spinners. Retexturable.
+
+### Seekable Playback Watchtower
+
+Watchtower that plays a given playback and lets the player scroll through its movement.
