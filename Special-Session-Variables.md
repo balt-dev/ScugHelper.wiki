@@ -81,6 +81,7 @@ If you need these variables stored in the level session (for example, for compat
 - `ScugHelper.SessionTime`
 - `ScugHelper.AimX`
 - `ScugHelper.AimY`
+- `ScugHelper.LimboTimer` - Settable
 
 ### Only available with [CommunalHelper](https://github.com/CommunalHelper/CommunalHelper)
 
