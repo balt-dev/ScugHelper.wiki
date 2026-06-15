@@ -335,3 +335,15 @@ Spinner that uses the GPU to render its outline. Probably more performant than r
 ### Seekable Playback Watchtower
 
 Watchtower that plays a given playback and lets the player scroll through its movement.
+
+### Physical Sand
+
+Deterministic falling sand, similar to a powdertoy game, based on a given texture. Can be tinted. Optionally collidable.
+
+### Raycasted Audio Controller
+
+Makes certain positional audio duck its volume based on occlusion to the top of the player's hitbox.
+
+### Dream Field
+
+Can be dreamdashed into, and jumped or dashed out of at any time. Not solid when not dreamdashing.
