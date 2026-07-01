@@ -372,18 +372,12 @@ Alternates of the vanilla versions that kill upon ANY collision check involving 
 
 ### Custom Distortion
 
-Entity that distorts the screen using a given, optionally animated, texture.
+Entity that distorts the screen using a given, optionally animated, texture. All textures are relative to `Graphics/Atlases/Gameplay/distortions/`.
 
-The underlying HLSL code can be seen below:
+The underlying HLSL code demonstrates how distortion textures can be authored:
 ```hlsl
-float4 Distort(float2 uv : TEXCOORD0, float4 vertColor : COLOR0) : COLOR {
-    float4 offsetPixel = tex2D(mapS, uv);
     int offsetX = (int) ((offsetPixel.r * 255 - 128) * offsetPixel.b);
     int offsetY = (int) ((offsetPixel.g * 255 - 128) * offsetPixel.b);
-    float2 texelOffset = float2(((float) offsetX) / BufferSize.x, ((float) offsetY) / BufferSize.y);
-
-    return tex2D(srcS, uv + texelOffset);
-}
 ```
 
 For example, `#8080FF` and `#F00F00` would both do nothing, but `#8180FF` and `#848040` would both shift one pixel to the right.
