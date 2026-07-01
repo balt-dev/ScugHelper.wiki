@@ -372,7 +372,7 @@ Alternates of the vanilla versions that kill upon ANY collision check involving 
 
 ### Custom Distortion
 
-Entity that distorts the screen using a given, optionally animated, texture. All textures are relative to `Graphics/Atlases/Gameplay/distortions/`.
+Entity that distorts the screen using a given, optionally animated, texture. All texture paths are relative to `Graphics/Atlases/Gameplay/distortions/`.
 
 The underlying HLSL code demonstrates how distortion textures can be authored:
 ```hlsl
