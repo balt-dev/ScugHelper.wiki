@@ -386,6 +386,8 @@ float4 Distort(float2 uv : TEXCOORD0, float4 vertColor : COLOR0) : COLOR {
 }
 ```
 
+For example, `#8080FF` and `#F00F00` would both do nothing, but `#8180FF` and `#848040` would both shift one pixel to the right.
+
 ### Instant Transition Controller
 
 Makes all room transitions instant, including the fade into or out of dark rooms. Unfortunately, does not affect HRT.
