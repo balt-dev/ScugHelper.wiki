@@ -347,3 +347,45 @@ Makes certain positional audio duck its volume based on occlusion to the top of 
 ### Dream Field
 
 Can be dreamdashed into, and jumped or dashed out of at any time. Not solid when not dreamdashing.
+
+### Flag Refill
+
+Refill that sets a flag when collected until the end of the next dash. Retexturable.
+
+### Baked Spinner Controller
+
+Bakes all spinners in the room to a texture.
+
+### Fuck Block
+
+A tile entity that sets the player's state to a specified state every time it's collided with by the player.
+
+Intentionally jank, have fun.
+
+### Jump Through Block
+
+A tile entity that only collides with entities not moving in its facing direction.
+
+### Unforgiving Fire Barrier / Ice Block
+
+Alternates of the vanilla versions that kill upon ANY collision check involving the player with the solid.
+
+### Custom Distortion
+
+Entity that distorts the screen using a given, optionally animated, texture.
+
+The underlying HLSL code can be seen below:
+```hlsl
+float4 Distort(float2 uv : TEXCOORD0, float4 vertColor : COLOR0) : COLOR {
+    float4 offsetPixel = tex2D(mapS, uv);
+    int offsetX = (int) ((offsetPixel.r * 255 - 128) * offsetPixel.b);
+    int offsetY = (int) ((offsetPixel.g * 255 - 128) * offsetPixel.b);
+    float2 texelOffset = float2(((float) offsetX) / BufferSize.x, ((float) offsetY) / BufferSize.y);
+
+    return tex2D(srcS, uv + texelOffset);
+}
+```
+
+### Instant Transition Controller
+
+Makes all room transitions instant, including the fade into or out of dark rooms. Unfortunately, does not affect HRT.
