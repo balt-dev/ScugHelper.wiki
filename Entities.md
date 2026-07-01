@@ -376,8 +376,8 @@ Entity that distorts the screen using a given, optionally animated, texture. All
 
 The underlying HLSL code demonstrates how distortion textures can be authored:
 ```hlsl
-    int offsetX = (int) ((offsetPixel.r * 255 - 128) * offsetPixel.b);
-    int offsetY = (int) ((offsetPixel.g * 255 - 128) * offsetPixel.b);
+int offsetX = (int) ((offsetPixel.r * 255 - 128) * offsetPixel.b);
+int offsetY = (int) ((offsetPixel.g * 255 - 128) * offsetPixel.b);
 ```
 
 For example, `#8080FF` and `#F00F00` would both do nothing, but `#8180FF` and `#848040` would both shift one pixel to the right.
