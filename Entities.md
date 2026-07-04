@@ -385,3 +385,7 @@ For example, `#8080FF` and `#F00F00` would both do nothing, but `#8180FF` and `#
 ### Instant Transition Controller
 
 Makes all room transitions instant, including the fade into or out of dark rooms. Unfortunately, does not affect HRT.
+
+### Spear
+
+A replication of the spears from Rain World. Inherits player momentum. Set the `ScugHelper.InfiniteSpears` flag to be given one every frame.
