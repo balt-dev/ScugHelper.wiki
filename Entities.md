@@ -388,4 +388,4 @@ Makes all room transitions instant, including the fade into or out of dark rooms
 
 ### Spear
 
-A replication of the spears from Rain World. Inherits player momentum. Set the `ScugHelper.InfiniteSpears` flag to be given one every frame.
+A replication of the spears from Rain World. Inherits player momentum. Set the `ScugHelper.InfiniteSpears` flag to be given one every frame, or with a cooldown set by the `ScugHelper.InfiniteSpearCooldown` slider.
