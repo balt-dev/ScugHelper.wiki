@@ -35,6 +35,7 @@ If you need these variables stored in the level session (for example, for compat
 - `ScugHelper.GravityHelper.Enabled`
 - `ScugHelper.ExtendedVariantMode.Enabled`
 - `ScugHelper.CommunalHelper.Enabled`
+- `ScugHelper.GameFocused`
 
 ### Only available with [GravityHelper](https://github.com/swoolcock/GravityHelper)
 
