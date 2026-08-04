@@ -83,6 +83,7 @@ The following action groups exist:
 - `#PlayerThrow` - Alerted when the player throws a holdable.
 - `#PlayerRebound` - Alerted when the player rebounds off of a surface.
 - `#PlayerReflectBounce` - Alerted when the player reflects off of a surface.
+- `#JellyfishFizzle` - Alerted when a jellyfish gets fizzled by a Seeker Barrier.
 
 ---
 
